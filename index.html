@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moldé fajas Colombia</title>
+<meta name="claude:search" content="Tienda online de la marca Moldé, fajas moldeadoras colombianas con pago contraentrega. La persona ve el producto ilustrado, calcula su talla con sus medidas, elige un combo y arma su pedido para confirmarlo por WhatsApp. Diseño cálido en café espresso, nude y coral, estilo landing de moda o tienda de shapewear.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--esp:#2e1a14;--nude:#ecc9b0;--skin:#d9a283;--coral:#ff5b45;--sand:#f7ebe1;
+--bg:light-dark(#fffaf6,#1d110d);--ink:light-dark(#2e1a14,#f6e7dc);--mut:light-dark(#7a5a4c,#c9ab9a);
+--card:light-dark(#ffffff,#2a1a14);--line:light-dark(#ecdcd0,#3d2820);--soft:light-dark(#f7ebe1,#26170f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.logo{font-family:Syne,Manrope,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4.4vw,48px);letter-spacing:-.02em}
+h3{font-size:20px}
+p{margin:0}
+a{color:inherit}
+img,svg{max-width:100%}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border-radius:999px;background:var(--coral);color:#fff;font-weight:800;text-decoration:none;border:0;font-size:16px;cursor:pointer;font-family:inherit}
+.btn:hover{filter:brightness(1.06)}
+.btn.ghost{background:transparent;color:inherit;border:2px solid currentColor}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:var(--esp);color:var(--sand);border-bottom:1px solid #ffffff14}
+nav .in{display:flex;align-items:center;gap:20px;height:64px;padding-inline:max(5vw,16px);max-width:none}
+.logo{font-size:28px;font-weight:800;letter-spacing:-.03em;text-decoration:none;display:flex;align-items:baseline}
+.logo i{font-style:normal;color:var(--coral)}
+nav .links{display:flex;gap:22px;margin-left:auto;font-weight:600;font-size:15px}
+nav .links a{text-decoration:none;opacity:.85}
+nav .links a:hover{opacity:1}
+nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+@media(max-width:760px){nav .links{display:none}nav .btn{margin-left:auto}}
+
+/* ticker */
+.tick{background:var(--coral);color:#fff;font-weight:700;font-size:14px;padding:9px max(5vw,16px);display:flex;gap:28px;justify-content:center;flex-wrap:wrap;text-align:center}
+
+/* hero */
+.hero{background:var(--esp);color:var(--sand);position:relative;overflow:hidden}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6.2vw,76px);letter-spacing:-.035em;font-weight:800}
+.hero .lead{font-size:clamp(17px,1.6vw,19px);margin-top:20px;max-width:34em;color:#f1d9c8}
+.price{display:flex;align-items:baseline;gap:14px;margin-top:28px;flex-wrap:wrap}
+.price b{font-family:Syne,sans-serif;font-size:clamp(34px,4vw,46px);color:#fff}
+.price s{opacity:.6;font-size:18px}
+.price span{background:var(--nude);color:var(--esp);font-weight:800;padding:4px 12px;border-radius:999px;font-size:14px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero .btn.ghost{color:var(--sand)}
+.ticks{display:flex;gap:18px;flex-wrap:wrap;margin-top:28px;font-size:14px;color:#e6c6b2}
+.ticks div{display:flex;align-items:center;gap:8px}
+.ticks svg{flex:none}
+.art{position:relative;aspect-ratio:1/1.08;width:100%}
+.art svg{width:100%;height:100%;display:block}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}.art{max-width:460px;margin:0 auto;order:-1}}
+
+/* trust strip */
+.strip{background:var(--nude);color:var(--esp)}
+.strip .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.strip b{display:block;font-family:Syne,sans-serif;font-size:clamp(22px,2.4vw,30px);line-height:1.1}
+.strip p{font-size:15px;margin-top:6px}
+@media(max-width:820px){.strip .in{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* benefits */
+.ben .in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px)}
+.ben .intro p{color:var(--mut);margin-top:16px;font-size:17px}
+.grid3{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.feat{background:var(--soft);border-radius:22px;padding:24px}
+.feat svg{width:44px;height:44px;margin-bottom:14px}
+.feat p{color:var(--mut);margin-top:8px;font-size:15px}
+@media(max-width:820px){.ben .in{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.grid3{grid-template-columns:minmax(0,1fr)}}
+
+/* size */
+.size{background:var(--soft)}
+.size .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.size .intro p{color:var(--mut);margin-top:14px;font-size:17px}
+.steps{margin-top:24px;display:grid;gap:14px}
+.step{display:flex;gap:14px;align-items:flex-start}
+.step em{flex:none;width:34px;height:34px;border-radius:50%;background:var(--esp);color:var(--sand);display:grid;place-items:center;font-style:normal;font-weight:800;font-family:Syne,sans-serif}
+:root[data-theme=dark] .step em{background:var(--nude);color:var(--esp)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .step em{background:var(--nude);color:var(--esp)}}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:clamp(20px,3vw,32px)}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+input,select{width:100%;min-height:50px;font:16px Manrope,sans-serif;padding:0 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+input:focus,select:focus{border-color:var(--coral);outline:none;box-shadow:0 0 0 3px #ff5b4533}
+.res{margin-top:20px;border-radius:18px;background:var(--esp);color:var(--sand);padding:20px;display:flex;gap:18px;align-items:center}
+.res .t{font-family:Syne,sans-serif;font-size:52px;font-weight:800;color:#fff;line-height:1;min-width:2.2em;text-align:center}
+.res p{font-size:15px}
+.sizes{margin-top:22px;display:grid;gap:6px}
+.sz{display:grid;grid-template-columns:3.4em minmax(0,1fr) 7.5em;gap:10px;align-items:center;font-size:14px}
+.sz b{font-family:Syne,sans-serif}
+.sz .bar{height:12px;border-radius:99px;background:var(--line);position:relative}
+.sz .bar i{position:absolute;top:0;bottom:0;border-radius:99px;background:var(--skin)}
+.sz.on .bar i{background:var(--coral)}
+.sz.on{font-weight:800}
+.sz span{text-align:right;color:var(--mut)}
+.note{font-size:13px;color:var(--mut);margin-top:14px}
+@media(max-width:820px){.size .in{grid-template-columns:minmax(0,1fr)}}
+
+/* combos */
+.combo .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:30px}
+.combo .head p{color:var(--mut);max-width:30em}
+.packs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pack{border:2px solid var(--line);border-radius:26px;padding:28px;background:var(--card);display:flex;flex-direction:column;gap:10px;position:relative;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.pack.on{border-color:var(--coral);box-shadow:0 14px 40px -18px #ff5b4588}
+.pack .tag{position:absolute;top:-13px;left:24px;background:var(--coral);color:#fff;font-weight:800;font-size:13px;padding:4px 12px;border-radius:99px}
+.pack h3{font-size:22px}
+.pack .p{font-family:Syne,sans-serif;font-size:36px;font-weight:800}
+.pack .u{color:var(--mut);font-size:14px}
+.pack ul{margin:6px 0 0;padding-left:18px;color:var(--mut);font-size:15px}
+.pack.hot{background:var(--esp);color:var(--sand);border-color:var(--esp)}
+.pack.hot .u,.pack.hot ul{color:#e6c6b2}
+.pack.hot.on{border-color:var(--coral)}
+@media(max-width:820px){.packs{grid-template-columns:minmax(0,1fr)}}
+
+/* how */
+.how{background:var(--esp);color:var(--sand)}
+.how .flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:34px;counter-reset:s}
+.how .f{border-top:3px solid var(--nude);padding-top:16px}
+.how .f b{font-family:Syne,sans-serif;font-size:20px;display:block;color:#fff}
+.how .f p{color:#e6c6b2;font-size:15px;margin-top:6px}
+@media(max-width:820px){.how .flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* order */
+.order .in{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:start}
+.form{display:grid;gap:14px;margin-top:24px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips button{min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:700 15px Manrope,sans-serif;cursor:pointer;display:flex;align-items:center;gap:8px}
+.chips button.on{border-color:var(--coral);background:#ff5b4518}
+.chips .dot{width:16px;height:16px;border-radius:50%;border:1px solid #0002}
+.sum{background:var(--soft);border-radius:26px;padding:clamp(20px,3vw,30px);position:sticky;top:90px}
+.sum dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 16px;margin:18px 0}
+.sum dt{color:var(--mut)}.sum dd{margin:0;text-align:right;font-weight:700}
+.sum .tot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding-top:16px;margin-bottom:18px}
+.sum .tot b{font-family:Syne,sans-serif;font-size:34px}
+.sum .btn{width:100%}
+.ok{display:none;margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;font-size:15px}
+.ok.show{display:block}
+.err{color:var(--coral);font-size:14px;font-weight:700;min-height:1em}
+@media(max-width:860px){.order .in{grid-template-columns:minmax(0,1fr)}.sum{position:static}}
+
+/* faq */
+.faq .in{max-width:860px}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{font-weight:800;font-size:18px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";font-family:Syne,sans-serif;font-size:26px;line-height:1;color:var(--coral)}
+details[open] summary::after{content:"–"}
+details p{color:var(--mut);margin-top:10px}
+
+footer{background:var(--esp);color:#e6c6b2;font-size:14px}
+footer .in{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:end}
+footer .logo{font-size:44px;color:var(--sand)}
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px -8px #0006}
+@media(prefers-reduced-motion:no-preference){.float{animation:fl 6s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-8px)}}}
+</style>
+</head>
+<body>
+
+<nav><div class="in">
+  <a class="logo" href="#top" aria-label="Moldé inicio">mold<i>é</i></a>
+  <div class="links"><a href="#beneficios">Beneficios</a><a href="#tallas">Tu talla</a><a href="#combos">Combos</a><a href="#preguntas">Preguntas</a></div>
+  <a class="btn" href="#pedido">Pedir ahora</a>
+</div></nav>
+<div class="tick"><span>Pagas cuando te llega</span><span>Envío gratis a toda Colombia</span><span>Cambio de talla sin costo</span></div>
+
+<header class="hero band" id="top"><div class="in">
+  <div>
+    <h1>La faja que se pone en segundos y te moldea al instante</h1>
+    <p class="lead">Faja colombiana de alta compresión con abertura fácil. Cintura marcada, abdomen plano y cola levantada bajo cualquier ropa, sin pelear con 30 ganchos.</p>
+    <div class="price"><b>$79.900</b><s>$129.900</s><span>2 por $119.900</span></div>
+    <div class="cta"><a class="btn" href="#pedido">Pedir y pagar al recibir</a><a class="btn ghost" href="#tallas">Calcular mi talla</a></div>
+    <div class="ticks">
+      <div><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#ff5b45"/><path d="M5.5 10.5l3 3 6-7" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>Contraentrega</div>
+      <div><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#ff5b45"/><path d="M5.5 10.5l3 3 6-7" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>Llega en 2 a 5 días</div>
+      <div><svg width="20" height="20" viewBox="0 0 20 20"><circle cx="10" cy="10" r="10" fill="#ff5b45"/><path d="M5.5 10.5l3 3 6-7" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>Confirmas por WhatsApp</div>
+    </div>
+  </div>
+  <div class="art">
+    <svg viewBox="0 0 500 540" role="img" aria-label="Ilustración de la faja Moldé sobre un maniquí, con sus partes señaladas">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a3326"/><stop offset="1" stop-color="#2e1a14"/></linearGradient>
+        <linearGradient id="fab" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c98b6c"/><stop offset=".45" stop-color="#eac0a3"/><stop offset="1" stop-color="#b9785a"/></linearGradient>
+        <linearGradient id="body" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8d5b45"/><stop offset=".5" stop-color="#b07a5f"/><stop offset="1" stop-color="#7a4b37"/></linearGradient>
+        <linearGradient id="stand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1a0f0b"/><stop offset=".5" stop-color="#4a2d22"/><stop offset="1" stop-color="#1a0f0b"/></linearGradient>
+      </defs>
+      <circle cx="250" cy="270" r="238" fill="url(#sky)"/>
+      <circle cx="250" cy="270" r="190" fill="#ff5b45" opacity=".14"/>
+      <ellipse cx="250" cy="512" rx="120" ry="14" fill="#000" opacity=".35"/>
+      <g class="float">
+      <!-- stand -->
+      <rect x="244" y="430" width="12" height="78" fill="url(#stand)"/>
+      <ellipse cx="250" cy="508" rx="60" ry="9" fill="#1a0f0b"/>
+      <!-- torso -->
+      <path d="M215 52 Q250 40 285 52 L290 78 Q340 90 352 118 Q366 160 352 205 Q338 245 330 268 Q322 290 340 330 Q362 380 352 432 L148 432 Q138 380 160 330 Q178 290 170 268 Q162 245 148 205 Q134 160 148 118 Q160 90 210 78 Z" fill="url(#body)"/>
+      <path d="M215 52 Q250 40 285 52 L288 70 Q250 80 212 70 Z" fill="#6b3f2e"/>
+      <!-- faja -->
+      <path d="M162 140 Q250 168 338 140 Q352 170 344 205 Q334 244 326 268 Q318 292 334 330 Q352 372 346 418 Q300 440 268 452 L250 470 L232 452 Q200 440 154 418 Q148 372 166 330 Q182 292 174 268 Q166 244 156 205 Q148 170 162 140 Z" fill="url(#fab)"/>
+      <!-- straps -->
+      <path d="M190 146 L206 78" stroke="#c98b6c" stroke-width="9" stroke-linecap="round"/>
+      <path d="M310 146 L294 78" stroke="#c98b6c" stroke-width="9" stroke-linecap="round"/>
+      <!-- bust cups line -->
+      <path d="M170 152 Q205 190 248 162 Q290 190 330 152" fill="none" stroke="#a96c50" stroke-width="3"/>
+      <!-- front panel -->
+      <path d="M214 196 Q250 210 286 196 L282 300 Q250 314 218 300 Z" fill="#e3b296" opacity=".8"/>
+      <!-- hooks / zipper line -->
+      <path d="M250 205 L250 445" stroke="#8d5b45" stroke-width="2.4" stroke-dasharray="7 6"/>
+      <g fill="#fff4ec">
+        <circle cx="244" cy="220" r="2.4"/><circle cx="256" cy="220" r="2.4"/>
+        <circle cx="244" cy="250" r="2.4"/><circle cx="256" cy="250" r="2.4"/>
+        <circle cx="244" cy="280" r="2.4"/><circle cx="256" cy="280" r="2.4"/>
+      </g>
+      <!-- butt lift curves -->
+      <path d="M170 360 Q205 395 240 372" fill="none" stroke="#a96c50" stroke-width="3"/>
+      <path d="M330 360 Q295 395 260 372" fill="none" stroke="#a96c50" stroke-width="3"/>
+      <!-- light edge -->
+      <path d="M338 140 Q352 170 344 205 Q334 244 326 268" fill="none" stroke="#f7d9c4" stroke-width="2" opacity=".7"/>
+      <!-- legs cut -->
+      <path d="M154 418 Q200 440 232 452 L250 470 L268 452 Q300 440 346 418 L352 432 L148 432 Z" fill="#000" opacity=".12"/>
+      </g>
+      <!-- callouts -->
+      <g font-family="Manrope,sans-serif" font-size="15" font-weight="700" fill="#f7ebe1">
+        <path d="M206 90 L120 70" stroke="#ecc9b0" stroke-width="1.5"/><circle cx="206" cy="90" r="4" fill="#ff5b45"/>
+        <text x="26" y="58">Tiras</text><text x="26" y="76" font-weight="500" font-size="13" fill="#e6c6b2">ajustables</text>
+        <path d="M286 240 L388 210" stroke="#ecc9b0" stroke-width="1.5"/><circle cx="286" cy="240" r="4" fill="#ff5b45"/>
+        <text x="392" y="200">Abertura</text><text x="392" y="218" font-weight="500" font-size="13" fill="#e6c6b2">quita fácil</text>
+        <path d="M176 270 L96 300" stroke="#ecc9b0" stroke-width="1.5"/><circle cx="176" cy="270" r="4" fill="#ff5b45"/>
+        <text x="16" y="318">Cintura</text><text x="16" y="336" font-weight="500" font-size="13" fill="#e6c6b2">alta compresión</text>
+        <path d="M318 382 L396 410" stroke="#ecc9b0" stroke-width="1.5"/><circle cx="318" cy="382" r="4" fill="#ff5b45"/>
+        <text x="380" y="430">Levanta</text><text x="380" y="448" font-weight="500" font-size="13" fill="#e6c6b2">cola</text>
+      </g>
+    </svg>
+  </div>
+</div></header>
+
+<section class="strip band" aria-label="Garantías"><div class="in">
+  <div><b>Pagas al recibir</b><p>Sin tarjeta. Revisas tu paquete y pagas en efectivo al mensajero.</p></div>
+  <div><b>Envío gratis</b><p>A cualquier ciudad o municipio de Colombia.</p></div>
+  <div><b>Cambio de talla</b><p>Si no te queda, te la cambiamos sin costo en 7 días.</p></div>
+  <div><b>Hecha en Colombia</b><p>Tela powernet de doble capa, el estándar de la faja colombiana.</p></div>
+</div></section>
+
+<section class="ben band" id="beneficios"><div class="in">
+  <div class="intro">
+    <h2>Moldea como una faja de clínica. Se quita como una prenda normal.</h2>
+    <p>La faja tradicional tiene un problema: ponértela es una pelea y para ir al baño te la tienes que quitar entera. Moldé tiene abertura inferior y cierre frontal, para que la uses todo el día sin pensarla.</p>
+  </div>
+  <div class="grid3">
+    <div class="feat"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#ff5b45"/><path d="M14 30 Q22 10 30 30" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M12 30h20" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><h3>Cintura de reloj de arena</h3><p>Compresión alta en abdomen y cintura que se nota desde el primer día, bajo jeans o vestido.</p></div>
+    <div class="feat"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#2e1a14"/><path d="M22 11v22M15 26l7 7 7-7" stroke="#ecc9b0" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Se quita fácil</h3><p>Abertura inferior para ir al baño sin quitártela, y cierre frontal que reemplaza los ganchos eternos.</p></div>
+    <div class="feat"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#d9a283"/><circle cx="16" cy="24" r="6" stroke="#2e1a14" stroke-width="3" fill="none"/><circle cx="28" cy="24" r="6" stroke="#2e1a14" stroke-width="3" fill="none"/></svg><h3>Levanta la cola</h3><p>Diseño de glúteo libre que realza la forma natural, sin aplanar.</p></div>
+    <div class="feat"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#ecc9b0"/><path d="M13 22h18M13 15h18M13 29h12" stroke="#2e1a14" stroke-width="3" stroke-linecap="round"/></svg><h3>Invisible bajo la ropa</h3><p>Costuras planas y colores piel que no marcan ni se transparentan.</p></div>
+  </div>
+</div></section>
+
+<section class="size band" id="tallas"><div class="in">
+  <div class="intro">
+    <h2>Acierta tu talla en 30 segundos</h2>
+    <p>La talla correcta es la diferencia entre una faja que moldea y una que se enrolla. Mídete con un metro de costura, sin apretar.</p>
+    <div class="steps">
+      <div class="step"><em>1</em><p><b>Cintura:</b> la parte más angosta, unos 3 dedos arriba del ombligo.</p></div>
+      <div class="step"><em>2</em><p><b>Cadera:</b> la parte más ancha de la cola, con los pies juntos.</p></div>
+      <div class="step"><em>3</em><p><b>¿Quedas entre dos tallas?</b> Pide la más grande si es tu primera faja. Si ya usas faja y quieres más compresión, la más pequeña.</p></div>
+    </div>
+  </div>
+  <div class="calc">
+    <div class="row2">
+      <div><label for="cin">Cintura (cm)</label><input id="cin" type="number" inputmode="numeric" min="50" max="130" value="76"></div>
+      <div><label for="cad">Cadera (cm)</label><input id="cad" type="number" inputmode="numeric" min="70" max="150" value="102"></div>
+    </div>
+    <div class="res" aria-live="polite"><div class="t" id="talla">M</div><p id="tmsg">Tu talla es M. Tu cintura está dentro del rango, te va a quedar firme sin apretar de más.</p></div>
+    <div class="sizes" id="sizes"></div>
+    <p class="note">Medidas en centímetros. Tabla de referencia hasta confirmar la del fabricante.</p>
+    <a class="btn" href="#pedido" id="usar" style="margin-top:18px;width:100%">Pedir en talla M</a>
+  </div>
+</div></section>
+
+<section class="combo band" id="combos"><div class="in">
+  <div class="head"><h2>Elige tu combo</h2><p>La mayoría pide dos: una para el día a día y otra para mientras lavas la primera.</p></div>
+  <div class="packs" id="packs"></div>
+</div></section>
+
+<section class="how band"><div class="in">
+  <h2>Así de fácil es pedir</h2>
+  <div class="flow">
+    <div class="f"><b>Llenas el pedido</b><p>Nombre, ciudad, dirección y talla. Un minuto.</p></div>
+    <div class="f"><b>Confirmas por WhatsApp</b><p>Te escribimos para verificar datos y talla antes de despachar.</p></div>
+    <div class="f"><b>Te llega en 2 a 5 días</b><p>Transportadora a tu puerta, en cualquier ciudad.</p></div>
+    <div class="f"><b>Pagas al recibir</b><p>En efectivo al mensajero. Sin anticipos.</p></div>
+  </div>
+</div></section>
+
+<section class="order band" id="pedido"><div class="in">
+  <div>
+    <h2>Haz tu pedido</h2>
+    <p style="color:var(--mut);margin-top:12px">No pagas nada ahora. Te confirmamos por WhatsApp y pagas cuando llegue.</p>
+    <form class="form" id="f" novalidate>
+      <div><label>Combo</label><div class="chips" id="ccombo"></div></div>
+      <div class="row2">
+        <div><label for="ft">Talla</label><select id="ft"></select></div>
+        <div><label>Color</label><div class="chips" id="ccolor"></div></div>
+      </div>
+      <div><label for="fn">Nombre y apellido</label><input id="fn" autocomplete="name" placeholder="María Fernanda Gómez"></div>
+      <div><label for="fc">Celular (WhatsApp)</label><input id="fc" type="tel" inputmode="tel" autocomplete="tel" placeholder="300 555 0123"></div>
+      <div class="row2">
+        <div><label for="fd">Departamento</label><select id="fd"></select></div>
+        <div><label for="fci">Ciudad o municipio</label><input id="fci" autocomplete="address-level2" placeholder="Medellín"></div>
+      </div>
+      <div><label for="fa">Dirección completa</label><input id="fa" autocomplete="street-address" placeholder="Cra 43A # 12-34, apto 501, barrio El Poblado"></div>
+      <p class="err" id="err"></p>
+    </form>
+  </div>
+  <aside class="sum">
+    <h3>Tu pedido</h3>
+    <dl id="sdl"></dl>
+    <div class="tot"><span>Total a pagar al recibir</span><b id="stot">$119.900</b></div>
+    <button class="btn" id="go" type="button">Confirmar pedido por WhatsApp</button>
+    <div class="ok" id="ok"></div>
+  </aside>
+</div></section>
+
+<section class="faq band" id="preguntas"><div class="in">
+  <h2 style="margin-bottom:16px">Preguntas frecuentes</h2>
+  <div id="faqs"></div>
+</div></section>
+
+<footer class="band"><div class="in">
+  <div><a class="logo" href="#top">mold<i>é</i></a><p style="margin-top:10px">Fajas colombianas que se quitan fácil.</p></div>
+  <p>Pago contraentrega en toda Colombia · Cambio de talla en 7 días<br>WhatsApp de ejemplo: 300 555 0000</p>
+</div></footer>
+
+<a class="wa" href="https://wa.me/573005550000" aria-label="Escríbenos por WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.8-1.3 2.2 2.2 0 00.1-1.3c0-.1-.2-.2-.5-.3z"/></svg></a>
+
+<script>
+{
+const WA='573005550000'; // número de ejemplo: cambiar por el real
+const $=i=>document.getElementById(i);
+const cop=n=>'$'+n.toLocaleString('es-CO');
+const SIZES=[['XS',58,64,84,92],['S',64,70,90,98],['M',70,77,96,104],['L',77,84,102,110],['XL',84,91,108,116],['2XL',91,99,114,123],['3XL',99,108,121,131]];
+const PACKS=[
+ {id:1,n:'1 faja',p:79900,was:129900,u:'Para probar',li:['Envío gratis','Cambio de talla gratis']},
+ {id:2,n:'2 fajas',p:119900,was:259800,u:'$59.950 cada una',li:['Envío gratis','Mezcla colores y tallas','Cambio de talla gratis'],tag:'La más pedida',hot:1},
+ {id:3,n:'3 fajas',p:159900,was:389700,u:'$53.300 cada una',li:['Envío gratis','Una para cada día','Cambio de talla gratis'],tag:'Mejor precio'}];
+const COLORS=[['Beige','#e3b99c'],['Café','#7a4b37'],['Negro','#1d1d1d']];
+const DEPS=['Antioquia','Atlántico','Bogotá D.C.','Bolívar','Boyacá','Caldas','Caquetá','Casanare','Cauca','Cesar','Chocó','Córdoba','Cundinamarca','Huila','La Guajira','Magdalena','Meta','Nariño','Norte de Santander','Putumayo','Quindío','Risaralda','San Andrés','Santander','Sucre','Tolima','Valle del Cauca','Arauca','Amazonas','Guainía','Guaviare','Vaupés','Vichada'];
+const FAQ=[
+ ['¿Cómo pago?','En efectivo al mensajero cuando recibes el paquete. No pedimos tarjeta ni anticipos.'],
+ ['¿Cuánto se demora?','Entre 2 y 5 días hábiles en ciudades principales. Municipios alejados pueden tardar un poco más.'],
+ ['¿Y si no me queda la talla?','Escríbenos por WhatsApp dentro de los 7 días después de recibirla, sin usar y con etiquetas, y te enviamos otra talla sin costo.'],
+ ['¿Sirve para después de una cirugía o del parto?','Es una faja moldeadora para uso diario. Si estás en recuperación médica, pregúntale primero a tu médico qué compresión necesitas.'],
+ ['¿Cuántas horas al día la puedo usar?','Empieza con 4 a 6 horas los primeros días y ve aumentando. Quítatela para dormir si sientes molestia.'],
+ ['¿Cómo la lavo?','A mano con agua fría y jabón suave. Sécala a la sombra, nunca en secadora.']];
+
+let st={size:'M',pack:2,color:'Beige'};
+
+function calc(){
+  const c=+$('cin').value,h=+$('cad').value;
+  let i=SIZES.findIndex(s=>c>=s[1]&&c<s[2]);
+  let msg;
+  if(!c){i=2}
+  if(i<0){i=c<SIZES[0][1]?0:SIZES.length-1;msg=c<SIZES[0][1]?'Tu medida está debajo de nuestra talla más pequeña. Te sugerimos XS.':'Tu medida supera nuestra tabla. Escríbenos por WhatsApp y te asesoramos.'}
+  const s=SIZES[i];
+  if(!msg){
+    msg='Tu talla es '+s[0]+'. ';
+    if(c>=s[2]-1&&i<SIZES.length-1)msg+='Estás en el límite: si es tu primera faja, pide '+SIZES[i+1][0]+'.';
+    else if(h&&h>s[4]+3)msg+='Tu cadera es amplia para esta talla: considera '+(SIZES[i+1]?.[0]||s[0])+' para que no te apriete en la cola.';
+    else msg+='Tu cintura está dentro del rango, te va a quedar firme sin apretar de más.';
+  }
+  st.size=s[0];
+  $('talla').textContent=s[0];$('tmsg').textContent=msg;
+  $('usar').textContent='Pedir en talla '+s[0];
+  const lo=55,hi=110;
+  $('sizes').innerHTML=SIZES.map(x=>`<div class="sz${x[0]===s[0]?' on':''}"><b>${x[0]}</b><div class="bar"><i style="left:${(x[1]-lo)/(hi-lo)*100}%;width:${(x[2]-x[1])/(hi-lo)*100}%"></i></div><span>${x[1]}–${x[2]-1} cm</span></div>`).join('');
+  $('ft').value=s[0];sum();
+}
+function packs(){
+  $('packs').innerHTML=PACKS.map(p=>`<button type="button" class="pack${p.hot?' hot':''}${p.id===st.pack?' on':''}" data-p="${p.id}">${p.tag?`<span class="tag">${p.tag}</span>`:''}<h3>${p.n}</h3><div class="p">${cop(p.p)}</div><div class="u">${p.u} · antes ${cop(p.was)}</div><ul>${p.li.map(l=>`<li>${l}</li>`).join('')}</ul></button>`).join('');
+  $('ccombo').innerHTML=PACKS.map(p=>`<button type="button" class="${p.id===st.pack?'on':''}" data-p="${p.id}">${p.n} · ${cop(p.p)}</button>`).join('');
+  $('ccolor').innerHTML=COLORS.map(c=>`<button type="button" class="${c[0]===st.color?'on':''}" data-c="${c[0]}"><span class="dot" style="background:${c[1]}"></span>${c[0]}</button>`).join('');
+}
+function sum(){
+  const p=PACKS.find(x=>x.id===st.pack);
+  const rows=[['Combo',p.n],['Talla',st.size],['Color',st.color],['Envío','Gratis']];
+  $('sdl').innerHTML=rows.map(r=>`<dt>${r[0]}</dt><dd>${r[1]}</dd>`).join('');
+  $('stot').textContent=cop(p.p);
+}
+function pick(e){
+  const b=e.target.closest('[data-p],[data-c]');if(!b)return;
+  if(b.dataset.p)st.pack=+b.dataset.p;else st.color=b.dataset.c;
+  packs();sum();
+}
+$('ft').innerHTML=SIZES.map(s=>`<option>${s[0]}</option>`).join('');
+$('fd').innerHTML='<option value="">Elige…</option>'+DEPS.sort((a,b)=>a.localeCompare(b,'es')).map(d=>`<option>${d}</option>`).join('');
+$('faqs').innerHTML=FAQ.map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
+$('ft').addEventListener('change',e=>{st.size=e.target.value;sum()});
+['cin','cad'].forEach(i=>$(i).addEventListener('input',calc));
+['packs','ccombo','ccolor'].forEach(i=>$(i).addEventListener('click',pick));
+$('go').addEventListener('click',()=>{
+  const v={n:$('fn').value.trim(),c:$('fc').value.replace(/\D/g,''),d:$('fd').value,ci:$('fci').value.trim(),a:$('fa').value.trim()};
+  const miss=[!v.n&&'nombre',v.c.length<10&&'celular de 10 dígitos',!v.d&&'departamento',!v.ci&&'ciudad',!v.a&&'dirección'].filter(Boolean);
+  if(miss.length){$('err').textContent='Falta: '+miss.join(', ')+'.';return}
+  $('err').textContent='';
+  const p=PACKS.find(x=>x.id===st.pack);
+  const msg=`Hola Moldé, quiero hacer mi pedido:\n• ${p.n}, talla ${st.size}, color ${st.color}\n• Total contraentrega: ${cop(p.p)}\n• Nombre: ${v.n}\n• Celular: ${v.c}\n• Dirección: ${v.a}, ${v.ci}, ${v.d}`;
+  const url='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+  const ok=$('ok');ok.classList.add('show');
+  ok.innerHTML='';
+  const t=document.createElement('p');t.textContent='¡Listo! Abre WhatsApp para enviarnos tu pedido y confirmarlo.';
+  const a=document.createElement('a');a.className='btn';a.href=url;a.textContent='Abrir WhatsApp';a.style.marginTop='12px';a.style.width='100%';a.style.background='#25d366';
+  ok.append(t,a);
+});
+packs();calc();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
