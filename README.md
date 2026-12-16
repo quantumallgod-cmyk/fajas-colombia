@@ -1,5 +1,5 @@
 # Tienda de fajas Colombia
 
-Landing de SONA, fajas moldeadoras. Pago contraentrega, pedidos por WhatsApp.
+Sitio de SONA por país. Colombia: línea de fajas FORMA (`co/fajas/`). Pago contraentrega, pedidos por WhatsApp.
 
 Sitio estático: `index.html`, publicado con GitHub Pages.
